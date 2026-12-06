@@ -15,4 +15,10 @@ public class SimpleCalculatorTest {
         assertEquals(2, new SimpleCalculator().minus(5, 3));
         assertEquals(-2, new SimpleCalculator().minus(3, 5));
     }
+
+    @Test
+    public void testMultiply() {
+        assertEquals(42, new SimpleCalculator().multiply(6, 7));
+        assertEquals(0, new SimpleCalculator().multiply(9, 0));
+    }
 }
